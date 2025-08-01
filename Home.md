@@ -6,3 +6,4 @@ Welcome to the workshop-n8n wiki!
 
 ## List of nodes
 * https://github.com/terschawebIT/n8n-nodes-mistral-ocr
+* https://github.com/nolifelover/n8n-qdrant-ollama-typhoonocr
