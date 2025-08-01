@@ -21,6 +21,11 @@ if ('events' in requests) {
 return message
 ```
 
+## If node :: to check type of event = `event`
+```
+{{ $json.body.events[0].type }}
+```
+
 Result
 ```
 [
