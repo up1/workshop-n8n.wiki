@@ -12,3 +12,4 @@ Welcome to the workshop-n8n wiki!
 ## References
 * https://github.com/terschawebIT/n8n-nodes-mistral-ocr
 * https://github.com/nolifelover/n8n-qdrant-ollama-typhoonocr
+* [no-code-architects-toolkit](https://github.com/stephengpope/no-code-architects-toolkit)
