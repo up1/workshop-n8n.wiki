@@ -6,6 +6,7 @@ Welcome to the workshop-n8n wiki!
 
 ## Community Nodes
 * https://docs.n8n.io/integrations/community-nodes/installation/
+* https://www.npmjs.com/search?q=keywords%3An8n-community-node-package
 * [Awesome N8N: Top 100 Community Nodes](https://github.com/restyler/awesome-n8n)
 
 ## References
